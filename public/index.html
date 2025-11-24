@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Company search</h1>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Job title (e.g., Java)">
+            <input type="text" id="locationInput" placeholder="Location (optional)">
+            <select id="radiusInput">
+                <option value="0">0 km</option>
+                <option value="10">10 km</option>
+                <option value="20">20 km</option>
+                <option value="30">30 km</option>
+                <option value="50">50 km</option>
+                <option value="100">100 km</option>
+            </select>
+            <button id="scrapeBtn">Search</button>
+        </div>
+        <div id="status" class="status"></div>
+
+        <div id="progressContainer" class="progress-container hidden">
+            <div class="progress-bar">
+                <div id="progressBarFill" class="progress-bar-fill" style="width: 0%"></div>
+            </div>
+            <p id="progressText">Initializing...</p>
+        </div>
+
+        <div id="result" class="result hidden">
+            <p>Search complete!</p>
+            <a id="downloadLink" href="#" class="download-btn">Download Excel</a>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
